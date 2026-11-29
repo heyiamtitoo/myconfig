@@ -13,7 +13,11 @@
         "udp": true
       },
       "sniffing": {
-        "destOverride": ["http", "tls", "quic"],
+        "destOverride": [
+          "http",
+          "tls",
+          "quic"
+        ],
         "enabled": true
       },
       "tag": "socks-in"
@@ -23,7 +27,11 @@
       "port": 10809,
       "protocol": "http",
       "sniffing": {
-        "destOverride": ["http", "tls", "quic"],
+        "destOverride": [
+          "http",
+          "tls",
+          "quic"
+        ],
         "enabled": true
       },
       "tag": "http-in"
@@ -83,19 +91,19 @@
       {
         "type": "field",
         "network": "tcp",
-        "port": "0-7005,7007-39599,39901-65535",
-        "outboundTag": "direct"
+        "port": "39000-39999",
+        "outboundTag": "proxy"
       },
       {
         "type": "field",
         "network": "udp",
-        "port": "0-10009,10021-65535",
-        "outboundTag": "direct"
+        "port": "10000-10999",
+        "outboundTag": "proxy"
       },
       {
         "type": "field",
         "network": "tcp,udp",
-        "outboundTag": "proxy"
+        "outboundTag": "direct"
       }
     ]
   }
