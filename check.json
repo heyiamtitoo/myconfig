@@ -1,5 +1,5 @@
 {
-  "remarks": "Powercheats-INDIA",
+  "remarks": "Powercheats-DIRECT",
   "log": {
     "loglevel": "warning"
   },
@@ -39,38 +39,16 @@
   ],
   "outbounds": [
     {
-      "protocol": "vless",
+      "protocol": "shadowsocks",
       "settings": {
-        "vnext": [
+        "servers": [
           {
-            "address": "screenshots-approval-temporary-reminder.trycloudflare.com",
+            "address": "45.195.129.126",
             "port": 443,
-            "users": [
-              {
-                "id": "9c4e7b2a-8f1d-4e6a-b3c5-7d2a9f4e1b86",
-                "encryption": "none",
-                "level": 0
-              }
-            ]
+            "method": "chacha20-ietf-poly1305",
+            "password": "Powercheats@2026"
           }
         ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "screenshots-approval-temporary-reminder.trycloudflare.com",
-          "alpn": [
-            "http/1.1"
-          ],
-          "fingerprint": "chrome"
-        },
-        "wsSettings": {
-          "headers": {
-            "Host": "screenshots-approval-temporary-reminder.trycloudflare.com"
-          },
-          "path": "/Powercheats"
-        }
       },
       "tag": "proxy"
     },
